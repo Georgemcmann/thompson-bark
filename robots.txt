@@ -1,0 +1,8 @@
+# Thompson Bark — dog grooming salon, Jamesburg NJ
+# Robots are welcome everywhere. Replace the sitemap URL with the real domain
+# after deployment (build.mjs writes it from js/config.js).
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.thompsonbark.example/sitemap.xml

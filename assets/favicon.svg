@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="tfb"><rect width="64" height="64" rx="14"/></clipPath></defs>
+  <g clip-path="url(#tfb)">
+    <rect width="64" height="64" fill="#334C42"/>
+    <ellipse cx="15" cy="27" rx="7.5" ry="12" fill="#E9A88E" transform="rotate(-12 15 27)"/>
+    <ellipse cx="49" cy="27" rx="7.5" ry="12" fill="#E9A88E" transform="rotate(12 49 27)"/>
+    <circle cx="32" cy="35" r="17" fill="#FBF6ED"/>
+    <circle cx="25.5" cy="32" r="3.4" fill="#29352F"/>
+    <circle cx="38.5" cy="32" r="3.4" fill="#29352F"/>
+    <ellipse cx="32" cy="41" rx="4.6" ry="3.6" fill="#29352F"/>
+    <path d="M32 44.4 v2.6 M32 47 q-1 2.6 -4.4 2.8 M32 47 q1 2.6 4.4 2.8" stroke="#29352F" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+    <path d="M28.6 51.5 q3.4 4.6 6.8 0 l0 -2.2 q-3.4 2.2 -6.8 0 Z" fill="#E9A88E"/>
+  </g>
+</svg>
